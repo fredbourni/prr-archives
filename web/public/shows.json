@@ -1,5 +1,35 @@
 [
   {
+    "name": "Syndrome Punk Rock - 27 Novembre 2026",
+    "slug": "syndrome-punk-rock-27-novembre-2026",
+    "created_time": "2026-11-29T22:25:00Z",
+    "picture_key": "extaudio/2/7/5/d/aa8c-69d8-4571-9f4f-e59c0bc5f8e1",
+    "tags": [
+      "Hardcore",
+      "Pop punk",
+      "Punk",
+      "Ska punk",
+      "Skate punk"
+    ],
+    "category": "Syndrome Punk Rock",
+    "audio_length": 3720
+  },
+  {
+    "name": "Le Punk Rock Show du Matin - 25 Novembre 2026 - #908",
+    "slug": "le-punk-rock-show-du-matin-25-novembre-2026-908",
+    "created_time": "2026-11-29T22:16:10Z",
+    "picture_key": "extaudio/e/8/3/9/813e-a871-4a55-8653-6f908375d865",
+    "tags": [
+      "Hardcore",
+      "Pop punk",
+      "Punk",
+      "Ska punk",
+      "Skate punk"
+    ],
+    "category": "Le Punk Rock Show du Matin",
+    "audio_length": 1695
+  },
+  {
     "name": "The Yuri Rawk Show - 24 Novembre 2026",
     "slug": "the-yurin-rawk-show-24-novembre-2026",
     "created_time": "2026-11-24T14:54:48Z",
