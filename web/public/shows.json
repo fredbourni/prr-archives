@@ -1,5 +1,33 @@
 [
   {
+    "name": "Syndrome Punk Rock - 04 Décembre 2026",
+    "slug": "syndrome-punk-rock-04-décembre-2026",
+    "created_time": "2026-12-08T01:12:16Z",
+    "picture_key": "extaudio/8/a/b/7/df17-ac1e-4294-87c5-a97a9ec21213",
+    "tags": [
+      "Hardcore",
+      "Pop punk",
+      "Punk",
+      "Ska punk",
+      "Skate punk"
+    ],
+    "category": "Syndrome Punk Rock",
+    "audio_length": 4139
+  },
+  {
+    "name": "Skampi Valencia Show - 03 Décembre 2026 - Episode 06",
+    "slug": "skampi-valencia-show-03-décembre-2026-episode-06",
+    "created_time": "2026-12-08T01:06:35Z",
+    "picture_key": "extaudio/a/4/9/e/a025-5815-442c-8ef5-8950a3abca1e",
+    "tags": [
+      "Hardcore",
+      "Punk",
+      "Ska punk"
+    ],
+    "category": "Skampi Valencia Show",
+    "audio_length": 3094
+  },
+  {
     "name": "Wayback Punk Machine - 30 Novembre 2026 - Loic (Double Negative, Splitcast, Pridebowl)",
     "slug": "wayback-punk-machine-30-novembre-2026-loic-double-negative-splitcast-pridebowl",
     "created_time": "2026-12-01T20:56:56Z",
